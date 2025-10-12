@@ -1,0 +1,38 @@
+.upload-page {
+  background: linear-gradient(135deg, #007bff, #6610f2);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.upload-card {
+  background: #fff;
+  border-radius: 1rem;
+  transition: all 0.3s ease-in-out;
+}
+
+.upload-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.upload-box {
+  display: block;
+  border: 2px dashed #007bff;
+  border-radius: 1rem;
+  padding: 2rem;
+  background-color: #f8f9fa;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.upload-box:hover {
+  background-color: #e9f2ff;
+  border-color: #6610f2;
+}
+
+button[type="submit"] {
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}

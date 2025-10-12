@@ -1,0 +1,38 @@
+.auth-bg {
+  background: linear-gradient(135deg, #007bff, #6610f2);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.auth-card {
+  background: #ffffff;
+  border-radius: 1rem;
+  transition: all 0.3s ease-in-out;
+  width: 100%;
+  max-width: 450px;
+}
+
+.auth-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.text-gradient {
+  background: linear-gradient(45deg, #007bff, #6610f2);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.form-control {
+  border-radius: 0.75rem;
+  padding: 0.8rem;
+  border: 1px solid #ced4da;
+}
+
+button[type="submit"] {
+  padding: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}

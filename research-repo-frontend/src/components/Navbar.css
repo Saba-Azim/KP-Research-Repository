@@ -1,0 +1,60 @@
+/* Navbar Glassmorphism + Gradient */
+.custom-navbar {
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Brand */
+.brand-text {
+  color: #fff;
+  letter-spacing: 1px;
+}
+.brand-highlight {
+  color: #00d4ff;
+  margin-left: 4px;
+}
+
+/* Nav Links */
+.nav-link {
+  color: rgba(255, 255, 255, 0.8) !important;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.nav-link:hover {
+  color: #00d4ff !important;
+}
+
+.active-nav {
+  color: #00d4ff !important;
+  font-weight: 600;
+}
+
+/* Animated underline */
+.nav-link::after {
+  content: "";
+  display: block;
+  height: 2px;
+  background: #00d4ff;
+  width: 0;
+  transition: width 0.3s;
+  margin: 0 auto;
+}
+.nav-link:hover::after,
+.active-nav::after {
+  width: 100%;
+}
+
+/* Logout Button Gradient */
+.btn-gradient {
+  background: linear-gradient(45deg, #00d4ff, #0072ff);
+  color: white;
+  border: none;
+  transition: all 0.3s ease;
+}
+.btn-gradient:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 212, 255, 0.4);
+}

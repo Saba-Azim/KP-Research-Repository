@@ -1,0 +1,55 @@
+.dashboard-container {
+  background: linear-gradient(135deg, #eef2f3 0%, #ffffff 100%);
+  min-height: 100vh;
+  backdrop-filter: blur(12px);
+}
+
+.text-gradient {
+  background: linear-gradient(90deg, #007bff, #6610f2);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.btn-glass {
+  background: rgba(0, 123, 255, 0.1);
+  color: #007bff;
+  border: 1px solid rgba(0, 123, 255, 0.3);
+  border-radius: 30px;
+  transition: all 0.3s ease;
+}
+
+.btn-glass:hover {
+  background: #007bff;
+  color: #fff;
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.8);
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+  transition: all 0.3s ease;
+}
+
+.glass-card:hover {
+  transform: translateY(-4px);
+}
+
+.icon-circle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  font-size: 28px;
+}
+
+.table-header {
+  background-color: #f8f9fa;
+  font-weight: bold;
+}
+
+.table-row:hover {
+  background-color: #f1f5ff;
+}
